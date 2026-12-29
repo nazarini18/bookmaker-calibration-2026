@@ -1,0 +1,6 @@
+odds_move_bucket,outcomes_2026,open_implied_prob_pct,actual_win_rate_pct,bias_vs_open_pct,flat_roi_open_pct,flat_roi_close_pct
+Drop > +20%,30697,28.31,39.2,10.89,28.08,-7.53
+Drop 10% to 20%,44469,38.88,45.36,6.48,5.33,-7.7
+Drop 5% to 10%,48664,44.65,49.81,5.16,1.1,-5.72
+Flat -5% to +5%,249977,49.57,50.38,0.81,-8.06,-8.07
+Drift < -10%,93615,35.23,26.69,-8.54,-34.18,-17.8
